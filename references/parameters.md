@@ -31,3 +31,4 @@
 | 文字韧性 | 375px/放大字号不裁切；截断有看全文路径；徽章不只靠颜色 |
 | 表单容错 | 失败不丢输入、改对清错、未保存关闭提醒、IME 组词回车不提交 |
 | 触控底线 | 热区 ≥44×44px、间距 ≥8px、键盘焦点可见、桌面 cursor: pointer |
+| 组件优先 | 复杂交互先查 20 组件清单（Sonner/cmdk/input-otp/Number Flow/Embla/dnd-kit/React Day Picker/Dropzone/TanStack Table/Floating UI/Radix/Headless UI/Vaul/Resizable Panels/Recharts/React Hook Form/React Hot Toast/React Select/Swiper/React Markdown），同类二选一，皮肤与词典参数对齐主规则 |
